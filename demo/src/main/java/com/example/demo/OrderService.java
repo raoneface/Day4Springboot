@@ -5,8 +5,11 @@ import com.example.demo.notification.NotificationService;
 import com.example.demo.notification.PopUpService;
 
 public class OrderService {
-    NotificationService notification = new EmailService();
 
+    NotificationService notification;
+     public OrderService(NotificationService notification){
+        this.notification = notification;
+     }
 
     public void placeOrder(){
         System.out.println("Order placed");
