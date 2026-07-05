@@ -1,0 +1,8 @@
+package com.example.demo.notification;
+
+public class EmailService implements NotificationService{
+    @Override
+    public void sendNotification() {
+        System.out.println("this is email notification");
+    }
+}

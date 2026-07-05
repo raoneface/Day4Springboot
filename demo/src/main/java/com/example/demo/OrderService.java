@@ -1,9 +1,15 @@
 package com.example.demo;
 
+import com.example.demo.notification.EmailService;
+import com.example.demo.notification.NotificationService;
+import com.example.demo.notification.PopUpService;
+
 public class OrderService {
-    EmailService mail1 = new EmailService();
-    public void placedOrder(){
-        System.out.println("order placed");
-        mail1.sendEmailService();
+    NotificationService notification = new EmailService();
+
+
+    public void placeOrder(){
+        System.out.println("Order placed");
+        notification.sendNotification();
     }
 }
